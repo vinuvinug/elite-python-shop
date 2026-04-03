@@ -1,0 +1,14 @@
+.order-summary {
+    background: white;
+    padding: 3rem;
+    border-radius: 0; /* Square edges for high-end look */
+    border: 1px solid #e2e8f0;
+    box-shadow: var(--card-shadow);
+}
+
+.summary-row.total {
+    font-size: 1.8rem;
+    border-top: 2px solid var(--primary-elite);
+    padding-top: 2rem;
+    color: var(--primary-elite);
+}

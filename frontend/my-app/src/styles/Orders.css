@@ -1,0 +1,76 @@
+.orders-container {
+    margin-top: 2rem;
+}
+
+.orders-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.order-card-pro {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--card-shadow);
+    border-left: 5px solid var(--secondary-color); /* Green strip for Paid status */
+    transition: transform 0.2s;
+}
+
+.order-card-pro:hover {
+    transform: scale(1.01);
+}
+
+.order-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: left;
+}
+
+.order-info strong {
+    font-size: 1.1rem;
+    color: var(--dark-bg);
+    word-break: break-all;
+}
+
+.order-info span {
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.order-price {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.order-status-badge {
+    background: #dcfce7; /* Light Green */
+    color: #166534; /* Dark Green */
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Empty State Styling */
+.no-orders {
+    text-align: center;
+    padding: 100px 0;
+    color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+    .order-card-pro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    .order-price { align-self: flex-end; }
+}
